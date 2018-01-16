@@ -60,4 +60,6 @@ ionic 更像是包装cordova的一些东西，其实有大部分东西UI都是io
 
 Vue.js
 
-待更新
+相比较angular的话，Vue的侵入不怎么强，我们平常需要或实用功能，Vue基本就有，相当于一个简化版的angular吧，有想深入了解的话，可以看看我写的一篇对于Vue的经验，毕竟主场是angular
+
+[从接手开发传统桌面端才想起Vue的好](http://blog.csdn.net/jack_king007/article/details/79050871)
