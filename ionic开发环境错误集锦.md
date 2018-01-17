@@ -16,3 +16,8 @@ cnpm install node-sass --save
 ### Error: Node Sass does not yet support your current environment: Windows 64-bit with Unsupported runtime (59)
 卸载node，重新安装
 开发ionic 我建议你是用node 8.9.1 百度一下下载地址就有了，
+
+
+### events.js:183 throw er; // Unhandled 'error' event
+
+cnpm install ws@3.3.2 --save-dev --save-exact
